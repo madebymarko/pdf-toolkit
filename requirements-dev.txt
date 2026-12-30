@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest
+pyinstaller
+pillow  # only used by PyInstaller to embed the .ico

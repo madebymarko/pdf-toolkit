@@ -1,0 +1,11 @@
+.venv/
+build/
+dist/
+__pycache__/
+*.spec
+.pytest_cache/
+.claude/
+*.pyc
+.ipynb_checkpoints/
+.env*
+*.pem
